@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desi Delights | Premium Indian Recipes</title>
+    <meta name="description" content="Explore a collection of authentic and delicious Indian recipes.">
+    <!-- Google Fonts -->
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Favicon placeholder -->
+    <link rel="icon" href="https://img.icons8.com/color/48/curry.png">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">Desi<span>Delights</span></div>
+        <div class="nav-links">
+            <!-- Navigation links if needed -->
+        </div>
+    </nav>
+
+    <!-- Controls Section -->
+    <section class="controls-section">
+        <h1>Discover Authentic Indian Flavors made by Ankush</h1>
+        <p>Explore our curated collection of traditional and modern Indian recipes.</p>
+        
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search recipes (e.g. Biryani, Paneer...)" autocomplete="off">
+        </div>
+
+        <div class="category-filters" id="categoryFilters">
+            <button class="filter-btn active" data-category="All">All Recipes</button>
+            <button class="filter-btn" data-category="Veg">Vegetarian</button>
+            <button class="filter-btn" data-category="Non-Veg">Non-Veg</button>
+            <button class="filter-btn" data-category="Snacks">Snacks</button>
+            <button class="filter-btn" data-category="Sweets">Sweets</button>
+        </div>
+    </section>
+
+    <!-- Recipe Grid -->
+    <main class="recipe-grid" id="recipeGrid">
+        <!-- Recipe cards will be injected here by JavaScript -->
+    </main>
+
+    <!-- Details Overlay (Modal) -->
+    <div class="details-overlay" id="detailsOverlay">
+        <div class="details-modal">
+            <div class="close-btn" id="closeDetails">&times;</div>
+            <div id="detailsContent">
+                <!-- Recipe details will be injected here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Desi Delights. Built with ❤️ for Indian Cuisine.</p>
+        <p>A Complete Static Frontend Experience</p>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="js/recipes.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
